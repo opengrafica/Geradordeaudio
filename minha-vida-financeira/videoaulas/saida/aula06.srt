@@ -1,0 +1,150 @@
+1
+00:00:00,030 --> 00:00:00,850
+Olá!
+
+2
+00:00:00,830 --> 00:00:03,210
+Hoje vamos entender os juros.
+
+3
+00:00:03,190 --> 00:00:06,370
+Eles podem jogar contra
+você, nas dívidas,
+
+4
+00:00:06,350 --> 00:00:09,090
+ou a seu favor, nos investimentos.
+
+5
+00:00:09,070 --> 00:00:13,890
+Nos juros simples, o rendimento é
+calculado só sobre o valor inicial.
+
+6
+00:00:13,870 --> 00:00:18,370
+Mil reais a um por cento ao
+mês rendem dez reais todo mês.
+
+7
+00:00:18,350 --> 00:00:22,050
+Em um ano, você teria
+mil cento e vinte reais.
+
+8
+00:00:22,030 --> 00:00:26,583
+Nos juros compostos, os juros de
+cada mês passam a render também.
+
+9
+00:00:26,563 --> 00:00:29,330
+São os famosos juros sobre juros.
+
+10
+00:00:29,310 --> 00:00:34,050
+Os mesmos mil reais virariam cerca de
+mil cento e vinte e seis reais em um
+
+11
+00:00:34,030 --> 00:00:34,730
+ano.
+
+12
+00:00:34,710 --> 00:00:39,170
+Parece pouco, mas com o tempo
+a diferença fica enorme.
+
+13
+00:00:39,150 --> 00:00:42,823
+O grande segredo dos
+juros compostos é o tempo.
+
+14
+00:00:42,803 --> 00:00:47,623
+Quem começa cedo, mesmo com pouco,
+muitas vezes chega mais longe do que
+
+15
+00:00:47,603 --> 00:00:49,783
+quem começa tarde com muito.
+
+16
+00:00:49,763 --> 00:00:53,170
+E aportes mensais aceleram ainda mais.
+
+17
+00:00:53,150 --> 00:00:56,850
+Por isso, a dica é:
+aporte com regularidade,
+
+18
+00:00:56,830 --> 00:01:00,250
+reinvista os rendimentos
+e tenha paciência.
+
+19
+00:01:00,230 --> 00:01:04,730
+É o tempo que transforma pequenos
+valores em grandes resultados.
+
+20
+00:01:04,710 --> 00:01:08,530
+Mas cuidado: no rotativo do
+cartão e no cheque especial,
+
+21
+00:01:08,510 --> 00:01:11,490
+os juros compostos jogam contra você.
+
+22
+00:01:11,470 --> 00:01:15,650
+Com taxas altas, uma dívida
+pode dobrar em poucos meses.
+
+23
+00:01:15,630 --> 00:01:20,610
+Por exemplo, uma dívida a doze por
+cento ao mês praticamente dobra em
+
+24
+00:01:20,590 --> 00:01:22,770
+pouco mais de seis meses.
+
+25
+00:01:22,750 --> 00:01:26,850
+Por isso, quitar dívidas caras
+costuma ser o melhor investimento que
+
+26
+00:01:26,830 --> 00:01:27,947
+existe.
+
+27
+00:01:27,927 --> 00:01:31,170
+Como atividade, abra as
+calculadoras da plataforma,
+
+28
+00:01:31,150 --> 00:01:35,970
+use a de juros compostos e simule
+um aporte mensal por dez e por vinte
+
+29
+00:01:35,950 --> 00:01:36,877
+anos.
+
+30
+00:01:36,857 --> 00:01:38,370
+Compare os resultados.
+
+31
+00:01:38,350 --> 00:01:42,690
+Este conteúdo é educativo,
+e as simulações não garantem rentabilidade
+
+32
+00:01:42,670 --> 00:01:43,650
+futura.
+
+33
+00:01:43,630 --> 00:01:45,220
+Até a próxima!
