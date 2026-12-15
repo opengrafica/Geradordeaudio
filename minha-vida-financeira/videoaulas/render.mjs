@@ -26,7 +26,8 @@ const duration = (f) => parseFloat(execFileSync("ffprobe", ["-v", "error", "-sho
 
 // ---------------- tempos: palavras do roteiro <-> palavras transcritas ----------------
 function timedWords(lesson) {
-  const tr = JSON.parse(fs.readFileSync(path.join(DIR, "transcricoes", `aula${pad(lesson.n)}.json`), "utf8"));
+  const tr = JSON.parse(fs.readFileSync(path.join(DIR, "transcricoes", `aula${pad(lesson.n)}.json`), "utf8"))
+    .filter((x) => !/^\[.*\]$/.test(x.t));
   const words = [];
   lesson.segments.forEach((seg, si) => seg.text.split(/\s+/).filter(Boolean).forEach((w) => words.push({ w, seg: si })));
   if (words.length !== tr.length) throw new Error(`aula ${lesson.n}: roteiro tem ${words.length} palavras, transcrição ${tr.length}`);
@@ -74,21 +75,48 @@ const stamp = (t, sep) => {
 const assT = (t) => { const cs = Math.round(t * 100); return `${Math.floor(cs / 360000)}:${pad(Math.floor(cs / 6000) % 60)}:${pad(Math.floor(cs / 100) % 60)}.${pad(cs % 100)}`; };
 const toSrt = (c) => c.map((x, i) => `${i + 1}\n${stamp(x.start, ",")} --> ${stamp(x.end, ",")}\n${wrap2(x.text).join("\n")}\n`).join("\n");
 const toVtt = (c) => "WEBVTT\n\n" + c.map((x) => `${stamp(x.start, ".")} --> ${stamp(x.end, ".")}\n${wrap2(x.text).join("\n")}\n`).join("\n");
-function toAss(c) {
-  // cores ASS = &HAABBGGRR
+// Legenda dinâmica (estilo CapCut): 1–3 palavras por vez, caixa alta, palavra falada em destaque e "pop" na entrada.
+function capcutGroups(words) {
+  const groups = []; let cur = [];
+  const flush = () => { if (cur.length) groups.push(cur); cur = []; };
+  for (let i = 0; i < words.length; i++) {
+    const w = words[i], next = words[i + 1];
+    cur.push(w);
+    const chars = cur.map((x) => x.w).join(" ").length;
+    const gap = next ? next.s - w.e : 9;
+    if (/[.!?,:;]$/.test(w.w) || cur.length >= 3 || chars >= 16 || gap > 0.35 || (next && next.seg !== w.seg)) flush();
+  }
+  flush();
+  return groups;
+}
+function toAss(words) {
+  const GOLD = "&H0056C0E0&", WHITE = "&H00FFFFFF&";
+  const clean = (t) => t.replace(/[{}\\]/g, "").toUpperCase();
+  const groups = capcutGroups(words);
+  const lines = [];
+  groups.forEach((g, gi) => {
+    const gEnd = Math.min(g[g.length - 1].e + 0.25, groups[gi + 1] ? groups[gi + 1][0].s : g[g.length - 1].e + 0.6);
+    g.forEach((w, wi) => {
+      const st = wi === 0 ? w.s - 0.04 : w.s;
+      const en = wi + 1 < g.length ? g[wi + 1].s : gEnd;
+      const pop = wi === 0 ? "\\fscx72\\fscy72\\t(0,110,\\fscx108\\fscy108)\\t(110,190,\\fscx100\\fscy100)" : "";
+      const txt = g.map((x, k) => (k === wi ? `{\\c${GOLD}\\3c&H00221004&}${clean(x.w)}{\\c${WHITE}\\3c&H00000000&}` : clean(x.w))).join(" ");
+      lines.push(`Dialogue: 0,${assT(st)},${assT(en)},Cap,,0,0,0,,{${pop}}${txt}`);
+    });
+  });
   return `[Script Info]
 ScriptType: v4.00+
 PlayResX: ${W}
 PlayResY: ${H}
-WrapStyle: 2
+WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Leg,Inter,50,&H00FFFFFF,&H00FFFFFF,&H33220D06,&H55220D06,-1,0,0,0,100,100,0,0,3,14,0,2,200,200,62,1
+Style: Cap,Inter Black,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,7,4,2,120,120,120,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-${c.map((x) => `Dialogue: 0,${assT(x.start)},${assT(x.end)},Leg,,0,0,0,,{\\fad(120,80)}${wrap2(x.text).join("\\N")}`).join("\n")}
+${lines.join("\n")}
 `;
 }
 
@@ -168,7 +196,7 @@ async function renderLesson(browser, lesson) {
   const cues = buildCues(words);
   fs.writeFileSync(path.join(OUT, `${id}.srt`), toSrt(cues));
   fs.writeFileSync(path.join(OUT, `${id}.vtt`), toVtt(cues));
-  fs.writeFileSync(path.join(work, "leg.ass"), toAss(cues));
+  fs.writeFileSync(path.join(work, "leg.ass"), toAss(words));
 
   const nSeg = lesson.segments.length;
   const segStart = lesson.segments.map((_, si) => words.find((w) => w.seg === si).s - 0.25);
