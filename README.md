@@ -18,3 +18,9 @@ View your app in AI Studio: https://ai.studio/apps/drive/1b3Li9MxuI1XnopsMPHWT59
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+---
+
+## Minha Vida Financeira
+
+A plataforma **Minha Vida Financeira** (educação e organização financeira, por assinatura) está na pasta [`minha-vida-financeira/`](minha-vida-financeira/README.md) — veja o README dela para publicar na Vercel, administrar e comercializar.
