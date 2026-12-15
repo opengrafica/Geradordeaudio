@@ -1,0 +1,317 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum UserStatus {
+  ACTIVE
+  BLOCKED
+}
+
+enum PlanInterval {
+  MONTHLY
+  SEMIANNUAL
+  ANNUAL
+}
+
+enum SubscriptionStatus {
+  TRIAL
+  PENDING
+  ACTIVE
+  EXPIRED
+  CANCELED
+}
+
+enum PaymentStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  REFUNDED
+  CANCELED
+}
+
+enum TxType {
+  INCOME
+  EXPENSE
+}
+
+enum TxKind {
+  FIXED
+  VARIABLE
+}
+
+enum BillType {
+  PAYABLE
+  RECEIVABLE
+}
+
+enum BillStatus {
+  OPEN
+  PAID
+}
+
+enum TicketStatus {
+  OPEN
+  ANSWERED
+  CLOSED
+}
+
+model User {
+  id               String          @id @default(cuid())
+  name             String
+  email            String          @unique
+  passwordHash     String
+  phone            String?
+  role             Role            @default(USER)
+  status           UserStatus      @default(ACTIVE)
+  lgpdConsentAt    DateTime?
+  lastLoginAt      DateTime?
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+  subscriptions    Subscription[]
+  payments         Payment[]
+  transactions     Transaction[]
+  bills            Bill[]
+  cards            CreditCard[]
+  debts            Debt[]
+  goals            Goal[]
+  investments      Investment[]
+  budgets          Budget[]
+  simulations      Simulation[]
+  lessonProgress   LessonProgress[]
+  tickets          SupportTicket[]
+  ticketMessages   TicketMessage[]
+}
+
+model Plan {
+  id            String         @id @default(cuid())
+  slug          String         @unique
+  name          String
+  interval      PlanInterval
+  months        Int
+  priceCents    Int
+  description   String         @default("")
+  features      String[]
+  highlight     Boolean        @default(false)
+  active        Boolean        @default(true)
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  subscriptions Subscription[]
+  payments      Payment[]
+}
+
+model Subscription {
+  id        String             @id @default(cuid())
+  userId    String
+  planId    String?
+  status    SubscriptionStatus @default(PENDING)
+  startsAt  DateTime           @default(now())
+  endsAt    DateTime
+  createdAt DateTime           @default(now())
+  updatedAt DateTime           @updatedAt
+  user      User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  plan      Plan?              @relation(fields: [planId], references: [id])
+  payments  Payment[]
+
+  @@index([userId])
+}
+
+model Payment {
+  id             String        @id @default(cuid())
+  userId         String
+  planId         String
+  subscriptionId String?
+  amountCents    Int
+  status         PaymentStatus @default(PENDING)
+  provider       String        @default("mercadopago")
+  providerRef    String?
+  checkoutUrl    String?
+  paidAt         DateTime?
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+  user           User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  plan           Plan          @relation(fields: [planId], references: [id])
+  subscription   Subscription? @relation(fields: [subscriptionId], references: [id])
+
+  @@index([userId])
+  @@index([status])
+}
+
+model Transaction {
+  id          String      @id @default(cuid())
+  userId      String
+  type        TxType
+  kind        TxKind      @default(VARIABLE)
+  description String
+  category    String
+  amount      Decimal     @db.Decimal(14, 2)
+  date        DateTime
+  cardId      String?
+  notes       String?
+  createdAt   DateTime    @default(now())
+  user        User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  card        CreditCard? @relation(fields: [cardId], references: [id], onDelete: SetNull)
+
+  @@index([userId, date])
+}
+
+model Bill {
+  id          String     @id @default(cuid())
+  userId      String
+  type        BillType
+  description String
+  category    String     @default("Outros")
+  amount      Decimal    @db.Decimal(14, 2)
+  dueDate     DateTime
+  status      BillStatus @default(OPEN)
+  paidAt      DateTime?
+  createdAt   DateTime   @default(now())
+  user        User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, dueDate])
+}
+
+model CreditCard {
+  id           String        @id @default(cuid())
+  userId       String
+  name         String
+  limit        Decimal       @db.Decimal(14, 2)
+  closingDay   Int
+  dueDay       Int
+  createdAt    DateTime      @default(now())
+  user         User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  transactions Transaction[]
+
+  @@index([userId])
+}
+
+model Debt {
+  id               String   @id @default(cuid())
+  userId           String
+  creditor         String
+  description      String   @default("")
+  balance          Decimal  @db.Decimal(14, 2)
+  monthlyRate      Decimal  @db.Decimal(8, 4)
+  minPayment       Decimal  @db.Decimal(14, 2)
+  dueDay           Int      @default(10)
+  createdAt        DateTime @default(now())
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Goal {
+  id            String    @id @default(cuid())
+  userId        String
+  name          String
+  type          String    @default("SAVINGS")
+  targetAmount  Decimal   @db.Decimal(14, 2)
+  currentAmount Decimal   @default(0) @db.Decimal(14, 2)
+  targetDate    DateTime
+  annualRate    Decimal   @default(0) @db.Decimal(8, 4)
+  createdAt     DateTime  @default(now())
+  user          User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Investment {
+  id            String   @id @default(cuid())
+  userId        String
+  name          String
+  type          String
+  amountInvested Decimal @db.Decimal(14, 2)
+  currentValue  Decimal  @db.Decimal(14, 2)
+  date          DateTime
+  createdAt     DateTime @default(now())
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Budget {
+  id        String  @id @default(cuid())
+  userId    String
+  month     String
+  category  String
+  amount    Decimal @db.Decimal(14, 2)
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, month, category])
+}
+
+model Simulation {
+  id        String   @id @default(cuid())
+  userId    String
+  kind      String
+  title     String
+  input     Json
+  result    Json
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model Lesson {
+  id         String           @id @default(cuid())
+  module     Int
+  order      Int              @default(1)
+  slug       String           @unique
+  title      String
+  summary    String           @default("")
+  content    String
+  exercises  Json             @default("[]")
+  activity   String           @default("")
+  published  Boolean          @default(true)
+  createdAt  DateTime         @default(now())
+  updatedAt  DateTime         @updatedAt
+  progress   LessonProgress[]
+
+  @@index([module, order])
+}
+
+model LessonProgress {
+  id          String   @id @default(cuid())
+  userId      String
+  lessonId    String
+  score       Int      @default(0)
+  completedAt DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lesson      Lesson   @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonId])
+}
+
+model SupportTicket {
+  id        String          @id @default(cuid())
+  userId    String
+  subject   String
+  status    TicketStatus    @default(OPEN)
+  createdAt DateTime        @default(now())
+  updatedAt DateTime        @updatedAt
+  user      User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages  TicketMessage[]
+
+  @@index([userId])
+}
+
+model TicketMessage {
+  id        String        @id @default(cuid())
+  ticketId  String
+  authorId  String
+  body      String
+  fromStaff Boolean       @default(false)
+  createdAt DateTime      @default(now())
+  ticket    SupportTicket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  author    User          @relation(fields: [authorId], references: [id], onDelete: Cascade)
+}

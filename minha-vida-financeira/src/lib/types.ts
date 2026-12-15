@@ -1,0 +1,1 @@
+export interface Tx { id: string; type: "INCOME" | "EXPENSE"; kind: "FIXED" | "VARIABLE"; description: string; category: string; amount: number; date: string; cardId: string | null; notes: string | null }
