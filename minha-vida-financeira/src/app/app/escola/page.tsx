@@ -3,6 +3,7 @@ import { CircleCheck, PlayCircle } from "lucide-react";
 import { requirePageUser } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { Progress } from "@/components/ui";
+import { temVideo } from "@/lib/videoaulas";
 
 export const metadata = { title: "Escola financeira" };
 
@@ -42,6 +43,7 @@ export default async function Escola() {
                 <div className="text-xs font-semibold uppercase tracking-wide text-gold-600">Módulo {l.module}{l.order > 1 ? ` · Aula ${l.order}` : ""}</div>
                 <div className="font-bold text-navy-900">{l.title}</div>
                 <p className="mt-1 line-clamp-2 text-sm text-slate-600">{l.summary}</p>
+                {temVideo(l.slug) && <div className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-navy-700"><PlayCircle size={14} /> Videoaula</div>}
                 {p && <div className="mt-1 text-xs font-semibold text-emerald-700">Concluída · {p.score}% de acertos</div>}
               </div>
             </Link>

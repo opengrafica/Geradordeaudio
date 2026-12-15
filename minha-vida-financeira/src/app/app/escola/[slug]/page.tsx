@@ -5,6 +5,7 @@ import remarkGfm from "remark-gfm";
 import { ArrowLeft, ArrowRight, ClipboardList } from "lucide-react";
 import { requirePageUser } from "@/lib/auth";
 import { prisma } from "@/lib/db";
+import { videoDaAula } from "@/lib/videoaulas";
 import { Quiz, type Exercise } from "./Quiz";
 
 export default async function Aula({ params }: { params: Promise<{ slug: string }> }) {
@@ -19,6 +20,7 @@ export default async function Aula({ params }: { params: Promise<{ slug: string 
   const idx = all.findIndex((l) => l.slug === slug);
   const prev = all[idx - 1];
   const next = all[idx + 1];
+  const video = videoDaAula(lesson.slug);
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <Link href="/app/escola" className="inline-flex items-center gap-1 text-sm font-semibold text-slate-500 hover:text-navy-800"><ArrowLeft size={16} /> Escola</Link>
@@ -27,6 +29,13 @@ export default async function Aula({ params }: { params: Promise<{ slug: string 
         <h1 className="page-title mt-1">{lesson.title}</h1>
         <p className="mt-2 text-slate-600">{lesson.summary}</p>
       </div>
+      {video && (
+        <div className="overflow-hidden rounded-2xl bg-navy-950 shadow-lg">
+          <video src={video.src} poster={video.poster} controls playsInline preload="metadata" className="aspect-video w-full">
+            Seu navegador não suporta vídeo.
+          </video>
+        </div>
+      )}
       <article className="card prose-mvf">
         <ReactMarkdown remarkPlugins={[remarkGfm]}>{lesson.content}</ReactMarkdown>
       </article>
