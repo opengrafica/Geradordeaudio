@@ -1,0 +1,146 @@
+1
+00:00:00,234 --> 00:00:00,930
+Olá!
+
+2
+00:00:00,910 --> 00:00:06,010
+Hoje vamos conhecer a renda fixa,
+a porta de entrada de muitas pessoas no
+
+3
+00:00:05,990 --> 00:00:07,730
+mundo dos investimentos.
+
+4
+00:00:07,710 --> 00:00:11,010
+Na renda fixa, você empresta
+dinheiro para o governo,
+
+5
+00:00:10,990 --> 00:00:15,090
+para bancos ou para empresas,
+e recebe juros em troca.
+
+6
+00:00:15,070 --> 00:00:19,330
+As regras de remuneração são
+definidas no momento da aplicação.
+
+7
+00:00:19,310 --> 00:00:23,090
+No Tesouro Direto, você compra
+títulos do governo federal.
+
+8
+00:00:23,070 --> 00:00:26,290
+Há opções atreladas à Selic, à inflação,
+
+9
+00:00:26,270 --> 00:00:29,730
+chamadas IPCA mais, e prefixadas.
+
+10
+00:00:29,710 --> 00:00:32,450
+É possível começar com valores baixos.
+
+11
+00:00:32,430 --> 00:00:36,290
+O Tesouro Selic costuma ser
+estudado para reserva de emergência,
+
+12
+00:00:36,270 --> 00:00:38,130
+por ter baixa oscilação.
+
+13
+00:00:38,110 --> 00:00:42,370
+Já o IPCA mais protege o poder
+de compra no longo prazo.
+
+14
+00:00:42,350 --> 00:00:45,170
+Os CDBs são emitidos por bancos.
+
+15
+00:00:45,150 --> 00:00:51,197
+Já as LCIs e LCAs são ligadas aos
+setores imobiliário e do agronegócio e,
+
+16
+00:00:51,177 --> 00:00:54,610
+para pessoa física,
+são isentas de imposto de renda.
+
+17
+00:00:54,590 --> 00:00:57,730
+Esses produtos contam
+com a garantia do FGC,
+
+18
+00:00:57,710 --> 00:00:59,730
+dentro dos limites do fundo.
+
+19
+00:00:59,710 --> 00:01:02,370
+Compare sempre a rentabilidade líquida,
+
+20
+00:01:02,350 --> 00:01:04,690
+ou seja, depois do imposto.
+
+21
+00:01:04,670 --> 00:01:10,130
+Às vezes uma LCI que rende menos no
+papel acaba entregando mais no bolso.
+
+22
+00:01:10,110 --> 00:01:13,410
+Mas renda fixa não significa risco zero.
+
+23
+00:01:13,390 --> 00:01:17,223
+Atenção ao prazo e à carência,
+à marcação a mercado,
+
+24
+00:01:17,203 --> 00:01:20,290
+que pode gerar perdas
+em resgates antecipados,
+
+25
+00:01:20,270 --> 00:01:24,290
+e ao imposto de renda, que diminui
+conforme o tempo da aplicação.
+
+26
+00:01:24,270 --> 00:01:28,290
+O imposto começa em vinte e dois e
+meio por cento para aplicações de até
+
+27
+00:01:28,270 --> 00:01:32,850
+seis meses e cai para quinze
+por cento depois de dois anos.
+
+28
+00:01:32,830 --> 00:01:36,450
+Como atividade, use o simulador
+para comparar Tesouro,
+
+29
+00:01:36,430 --> 00:01:39,810
+CDB e LCI com o mesmo valor e prazo,
+
+30
+00:01:39,790 --> 00:01:42,770
+e veja qual sobra mais
+depois do imposto.
+
+31
+00:01:42,750 --> 00:01:47,010
+Este conteúdo é educativo e não
+é recomendação de investimento.
+
+32
+00:01:46,990 --> 00:01:48,660
+Até a próxima!

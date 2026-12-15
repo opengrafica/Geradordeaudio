@@ -1,0 +1,152 @@
+1
+00:00:00,030 --> 00:00:00,850
+Olá!
+
+2
+00:00:00,830 --> 00:00:04,050
+Nesta aula vamos conhecer
+a renda variável,
+
+3
+00:00:04,030 --> 00:00:07,090
+onde o retorno não é
+definido de antemão.
+
+4
+00:00:07,070 --> 00:00:10,730
+Ao comprar ações, você se
+torna sócio de uma empresa.
+
+5
+00:00:10,710 --> 00:00:14,930
+Você pode ganhar com a valorização
+e com a distribuição de lucros,
+
+6
+00:00:14,910 --> 00:00:16,290
+os dividendos.
+
+7
+00:00:16,270 --> 00:00:20,810
+Mas o preço oscila todos os
+dias, e pode cair bastante.
+
+8
+00:00:20,790 --> 00:00:24,930
+A renda variável pode oferecer
+retornos maiores no longo prazo,
+
+9
+00:00:24,910 --> 00:00:28,850
+mas exige preparo emocional
+para enfrentar as oscilações.
+
+10
+00:00:28,830 --> 00:00:31,250
+Por isso, antes de comprar uma ação,
+
+11
+00:00:31,230 --> 00:00:34,730
+estude a empresa:
+o que ela faz, se dá lucro,
+
+12
+00:00:34,710 --> 00:00:38,770
+se tem dívidas e quais são
+as perspectivas do setor.
+
+13
+00:00:38,750 --> 00:00:44,850
+Os fundos imobiliários, ou FIIs,
+reúnem imóveis e títulos do setor.
+
+14
+00:00:44,830 --> 00:00:47,810
+Eles costumam distribuir
+rendimentos mensais,
+
+15
+00:00:47,790 --> 00:00:50,530
+mas o valor das cotas também varia.
+
+16
+00:00:50,510 --> 00:00:55,010
+Eles são uma forma de ter renda ligada
+ao mercado imobiliário sem precisar
+
+17
+00:00:54,990 --> 00:00:57,010
+comprar um imóvel inteiro.
+
+18
+00:00:56,990 --> 00:01:00,850
+Já os ETFs são fundos
+que acompanham um índice,
+
+19
+00:01:00,830 --> 00:01:02,290
+como o Ibovespa.
+
+20
+00:01:02,270 --> 00:01:06,170
+Com uma única compra,
+você tem uma carteira diversificada,
+
+21
+00:01:06,150 --> 00:01:08,130
+geralmente com custo baixo.
+
+22
+00:01:08,110 --> 00:01:11,930
+Algumas regras de ouro:
+pense no longo prazo,
+
+23
+00:01:11,910 --> 00:01:17,250
+diversifique, invista apenas o dinheiro
+que não vai precisar tão cedo e
+
+24
+00:01:17,230 --> 00:01:19,650
+nunca siga dicas milagrosas.
+
+25
+00:01:19,630 --> 00:01:22,130
+Quedas fazem parte do caminho.
+
+26
+00:01:22,110 --> 00:01:24,850
+Uma boa prática é investir aos poucos,
+
+27
+00:01:24,830 --> 00:01:29,570
+todo mês, em vez de tentar acertar o
+melhor momento de entrar no mercado.
+
+28
+00:01:29,550 --> 00:01:32,580
+Ninguém consegue prever
+isso com segurança.
+
+29
+00:01:32,563 --> 00:01:37,370
+Como atividade, pesquise o que é o
+Ibovespa e simule um ETF no simulador
+
+30
+00:01:37,350 --> 00:01:41,650
+da plataforma, testando cenários
+diferentes de rentabilidade.
+
+31
+00:01:41,630 --> 00:01:45,130
+Este conteúdo é educativo,
+não é recomendação,
+
+32
+00:01:45,110 --> 00:01:47,370
+e não há garantia de retorno.
+
+33
+00:01:47,350 --> 00:01:49,060
+Até a próxima!
