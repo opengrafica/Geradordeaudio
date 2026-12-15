@@ -1,12 +1,12 @@
 import { prisma } from "@/lib/db";
-import { apiAdmin, handle, HttpError, json, parse } from "@/lib/api";
+import { apiAdmin, handle, HttpError, json, parsePatch } from "@/lib/api";
 import { planSchema } from "../schema";
 
 type Ctx = { params: Promise<{ id: string }> };
 export const PATCH = handle<Ctx>(async (req, { params }) => {
   await apiAdmin();
   const { id } = await params;
-  return json(await prisma.plan.update({ where: { id }, data: await parse(req, planSchema.partial()) }));
+  return json(await prisma.plan.update({ where: { id }, data: await parsePatch(req, planSchema.partial()) }));
 });
 export const DELETE = handle<Ctx>(async (_req, { params }) => {
   await apiAdmin();

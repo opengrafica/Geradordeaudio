@@ -6,17 +6,17 @@ const prisma = new PrismaClient();
 
 const PLANS = [
   {
-    slug: "mensal", name: "Mensal", interval: "MONTHLY" as const, months: 1, priceCents: 2990, highlight: false,
+    slug: "mensal", name: "Mensal", interval: "MONTHLY" as const, months: 1, priceCents: 4990, highlight: false,
     description: "Ideal para conhecer a plataforma e começar a organizar suas finanças.",
     features: ["Acesso completo à plataforma", "Escola com 10 módulos", "Todas as calculadoras e simuladores", "Relatórios em PDF", "Suporte por chamados"],
   },
   {
-    slug: "semestral", name: "Semestral", interval: "SEMIANNUAL" as const, months: 6, priceCents: 14990, highlight: false,
+    slug: "semestral", name: "Semestral", interval: "SEMIANNUAL" as const, months: 6, priceCents: 24990, highlight: false,
     description: "Seis meses para sair das dívidas e montar sua reserva.",
     features: ["Tudo do plano Mensal", "Economia de 16% em relação ao mensal", "Tempo para completar a Escola"],
   },
   {
-    slug: "anual", name: "Anual", interval: "ANNUAL" as const, months: 12, priceCents: 23990, highlight: true,
+    slug: "anual", name: "Anual", interval: "ANNUAL" as const, months: 12, priceCents: 39990, highlight: true,
     description: "O melhor custo-benefício para transformar sua vida financeira.",
     features: ["Tudo do plano Semestral", "Economia de 33% em relação ao mensal", "Um ano inteiro de acompanhamento de metas"],
   },

@@ -21,6 +21,23 @@ export async function parse<T>(req: Request, schema: ZodType<T>): Promise<T> {
   return schema.parse(body);
 }
 
+/**
+ * Atualização parcial: valida com o schema parcial, mas mantém SOMENTE os campos enviados
+ * (evita que valores padrão do schema sobrescrevam dados existentes).
+ */
+export async function parsePatch<T extends Record<string, unknown>>(req: Request, schema: ZodType<T>): Promise<Partial<T>> {
+  let body: unknown;
+  try {
+    body = await req.json();
+  } catch {
+    throw new HttpError(400, "JSON inválido");
+  }
+  if (!body || typeof body !== "object" || Array.isArray(body)) throw new HttpError(400, "JSON inválido");
+  const parsed = schema.parse(body) as Record<string, unknown>;
+  const sent = new Set(Object.keys(body));
+  return Object.fromEntries(Object.entries(parsed).filter(([k, v]) => sent.has(k) && v !== undefined)) as Partial<T>;
+}
+
 /** Exige usuário logado e com assinatura ativa (ou admin). */
 export async function apiUser(opts: { subscription?: boolean } = { subscription: true }) {
   const user = await currentUser();

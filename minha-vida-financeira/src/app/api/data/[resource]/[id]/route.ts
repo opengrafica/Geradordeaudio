@@ -1,5 +1,5 @@
 import { prisma, plain } from "@/lib/db";
-import { apiUser, handle, HttpError, json, parse } from "@/lib/api";
+import { apiUser, handle, HttpError, json, parsePatch } from "@/lib/api";
 import { RESOURCES, isResource } from "@/lib/resources";
 
 type Ctx = { params: Promise<{ resource: string; id: string }> };
@@ -18,8 +18,7 @@ export const PATCH = handle<Ctx>(async (req, { params }) => {
   const user = await apiUser();
   const { resource, id } = await params;
   const { cfg, delegate } = await owned(resource, id, user.id);
-  const data = (await parse(req, cfg.schema.partial() as unknown as import("zod").ZodType<Record<string, unknown>>)) as Record<string, unknown>;
-  for (const k of Object.keys(data)) if (data[k] === undefined) delete data[k];
+  const data = (await parsePatch(req, cfg.schema.partial() as unknown as import("zod").ZodType<Record<string, unknown>>)) as Record<string, unknown>;
   if (resource === "transactions" && data.cardId) {
     const card = await prisma.creditCard.findFirst({ where: { id: String(data.cardId), userId: user.id } });
     if (!card) throw new HttpError(400, "Cartão inválido");

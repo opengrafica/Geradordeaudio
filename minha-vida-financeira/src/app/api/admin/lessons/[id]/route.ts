@@ -1,5 +1,5 @@
 import { prisma } from "@/lib/db";
-import { apiAdmin, handle, json, parse } from "@/lib/api";
+import { apiAdmin, handle, json, parsePatch } from "@/lib/api";
 import { lessonSchema } from "../schema";
 
 type Ctx = { params: Promise<{ id: string }> };
@@ -11,7 +11,7 @@ export const GET = handle<Ctx>(async (_req, { params }) => {
 export const PATCH = handle<Ctx>(async (req, { params }) => {
   await apiAdmin();
   const { id } = await params;
-  return json(await prisma.lesson.update({ where: { id }, data: await parse(req, lessonSchema.partial()) }));
+  return json(await prisma.lesson.update({ where: { id }, data: await parsePatch(req, lessonSchema.partial()) }));
 });
 export const DELETE = handle<Ctx>(async (_req, { params }) => {
   await apiAdmin();
