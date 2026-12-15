@@ -1,0 +1,664 @@
+[
+  {
+    "n": 1,
+    "slug": "educacao-financeira-do-zero",
+    "title": "Educação financeira do zero",
+    "segments": [
+      {
+        "slide": "Bem-vindo!",
+        "bullets": [
+          "Educação financeira sem complicação",
+          "Seu dinheiro, suas decisões"
+        ],
+        "text": "Olá! Seja bem-vindo à primeira aula do Minha Vida Financeira. Hoje vamos falar de educação financeira do zero, sem complicação.",
+        "scene": "a smiling Brazilian woman in her 30s opening a laptop at a bright home desk, welcoming mood"
+      },
+      {
+        "slide": "O que é educação financeira",
+        "bullets": [
+          "Não é sobre ganhar muito",
+          "É saber para onde o dinheiro vai",
+          "Hábitos fazem a diferença"
+        ],
+        "text": "Educação financeira não é sobre ganhar muito dinheiro. É sobre saber para onde o seu dinheiro vai, e decidir isso com consciência. Muita gente ganha bem e vive apertada, enquanto outras pessoas, com renda menor, conseguem guardar todo mês. A diferença quase sempre está nos hábitos.",
+        "scene": "close-up of hands holding a few Brazilian real banknotes and a smartphone, thoughtful mood"
+      },
+      {
+        "slide": "Passo 1: anote tudo",
+        "bullets": [
+          "Tudo o que entra",
+          "Tudo o que sai",
+          "O que você não vê, não controla"
+        ],
+        "text": "O primeiro passo é simples: anote tudo o que entra e tudo o que sai. Salário, renda extra, contas fixas, mercado, transporte e até aquele cafezinho do dia a dia. Sem anotar, você não enxerga. E o que você não enxerga, você não controla.",
+        "scene": "a notebook with handwritten expense list and a pen next to a coffee cup and receipts on a wooden table"
+      },
+      {
+        "slide": "Passo 2: necessidade × desejo",
+        "bullets": [
+          "Necessidade: moradia, comida, saúde",
+          "Desejo: é bom, mas pode esperar",
+          "Desejos não podem tomar o lugar do futuro"
+        ],
+        "text": "O segundo passo é separar o que é necessidade do que é desejo. Necessidade é moradia, alimentação, saúde e transporte. Desejo é tudo aquilo que é bom, mas pode esperar. Não há nada de errado em ter desejos. O problema é quando eles ocupam o espaço das necessidades, ou do seu futuro.",
+        "scene": "a supermarket aisle with a shopping cart in soft focus, a hand choosing groceries"
+      },
+      {
+        "slide": "Passo 3: pague-se primeiro",
+        "bullets": [
+          "Separe uma parte assim que receber",
+          "Comece com 5%",
+          "O hábito vem antes do valor"
+        ],
+        "text": "O terceiro passo é pagar a si mesmo primeiro. Assim que o dinheiro entrar, separe uma parte para você, mesmo que pequena. Pode ser cinco por cento. O importante é criar o hábito. Com o tempo, esse valor cresce.",
+        "scene": "a glass jar with coins and folded banknotes on a windowsill, sunlight, growth concept"
+      },
+      {
+        "slide": "Atividade da aula",
+        "bullets": [
+          "Anote todos os gastos por 7 dias",
+          "Marque: necessidade ou desejo",
+          "Registre na aba Lançamentos"
+        ],
+        "text": "Como atividade, anote todos os seus gastos dos próximos sete dias, sem exceção. Você pode usar a aba Lançamentos da plataforma. No fim da semana, marque o que foi necessidade e o que foi desejo. Você vai se surpreender. Lembre-se: este conteúdo é educativo e não é recomendação de investimento. Até a próxima aula!",
+        "scene": "a young Brazilian man writing in a small notebook on a sofa, calm evening light"
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "slug": "como-organizar-o-salario",
+    "title": "Como organizar o salário",
+    "segments": [
+      {
+        "slide": "Organizando o salário",
+        "bullets": [
+          "Dar um destino a cada real",
+          "Antes de o mês começar"
+        ],
+        "text": "Olá! Nesta aula você vai aprender a organizar o seu salário, dando um destino para cada real antes mesmo de o mês começar.",
+        "scene": "a Brazilian professional woman reviewing her paycheck on a tablet in a modern apartment"
+      },
+      {
+        "slide": "O erro mais comum",
+        "bullets": [
+          "Gastar primeiro",
+          "Guardar o que sobrar",
+          "Quase nunca sobra"
+        ],
+        "text": "O erro mais comum é gastar primeiro e tentar guardar o que sobrar. Na prática, quase nunca sobra. Por isso, a ordem precisa ser invertida: primeiro você planeja, depois você gasta. Sem planejamento, o salário parece sumir em poucos dias, e no fim do mês fica aquela sensação de que você trabalhou só para pagar contas.",
+        "scene": "an empty wallet on a table next to a pile of bills, slightly moody light"
+      },
+      {
+        "slide": "Método 50 · 30 · 20",
+        "bullets": [
+          "50% necessidades",
+          "30% desejos e estilo de vida",
+          "20% futuro: reserva, dívidas, investimentos"
+        ],
+        "text": "Um método simples é o cinquenta, trinta, vinte. Cinquenta por cento da renda vai para as necessidades, como aluguel, contas e mercado. Trinta por cento para desejos e estilo de vida. E vinte por cento para o futuro: reserva de emergência, quitar dívidas e investir. Por exemplo: com uma renda de três mil reais, seriam mil e quinhentos para necessidades, novecentos para desejos e seiscentos para o futuro.",
+        "scene": "three neat stacks of coins of different heights on a desk, organized budgeting concept"
+      },
+      {
+        "slide": "Ajuste à sua realidade",
+        "bullets": [
+          "Os percentuais são um ponto de partida",
+          "Com dívidas: priorize quitá-las",
+          "Revise todo mês"
+        ],
+        "text": "Esses percentuais são um ponto de partida, não uma regra rígida. Se suas contas fixas passam de cinquenta por cento, tudo bem: ajuste e procure reduzir aos poucos. Se você tem dívidas caras, a parte do futuro deve ir primeiro para quitá-las.",
+        "scene": "a couple at a dining table planning their budget together with a laptop and calculator"
+      },
+      {
+        "slide": "Datas e automação",
+        "bullets": [
+          "Alinhe vencimentos ao dia do pagamento",
+          "Agende a transferência para a reserva",
+          "Menos esforço, mais constância"
+        ],
+        "text": "Uma dica prática: concentre os vencimentos das contas logo depois do dia do pagamento e agende uma transferência automática para a sua reserva. Assim você depende menos de força de vontade.",
+        "scene": "a calendar on a wall with dates circled, smartphone showing a scheduled transfer"
+      },
+      {
+        "slide": "Atividade da aula",
+        "bullets": [
+          "Abra a aba Planejamento",
+          "Defina um limite por categoria",
+          "Compare no fim do mês"
+        ],
+        "text": "Como atividade, abra a aba Planejamento da plataforma e defina um limite para cada categoria do seu mês. No final, compare o planejado com o realizado e veja onde ajustar. Este conteúdo é educativo. Até a próxima!",
+        "scene": "a person using a budgeting app on a smartphone, close-up of hands, clean desk"
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "slug": "como-controlar-os-gastos",
+    "title": "Como controlar os gastos",
+    "segments": [
+      {
+        "slide": "Controlando os gastos",
+        "bullets": [
+          "Pequenos gastos, grande impacto",
+          "Controle sem sofrimento"
+        ],
+        "text": "Olá! Hoje o assunto é controle de gastos. E a boa notícia é que controlar não significa viver sem prazer, e sim gastar com intenção.",
+        "scene": "a person looking at their smartphone banking app with a relieved smile, cozy cafe"
+      },
+      {
+        "slide": "Os gastos invisíveis",
+        "bullets": [
+          "Delivery, cafezinho, apps",
+          "Assinaturas esquecidas",
+          "Tarifas e juros pequenos"
+        ],
+        "text": "Os maiores vilões costumam ser os gastos invisíveis: o delivery de toda semana, o cafezinho, as assinaturas que você nem usa mais e as pequenas tarifas bancárias. Sozinhos parecem pouco, mas somados podem chegar a centenas de reais por mês.",
+        "scene": "many small delivery bags and a coffee cup on a kitchen counter, subtle overspending concept"
+      },
+      {
+        "slide": "A conta que assusta",
+        "bullets": [
+          "R$ 15 por dia",
+          "≈ R$ 450 por mês",
+          "≈ R$ 5.400 por ano"
+        ],
+        "text": "Faça a conta: quinze reais por dia viram cerca de quatrocentos e cinquenta reais por mês, e mais de cinco mil reais por ano. Isso pode ser a sua reserva de emergência inteira. E aqui vale um alerta sobre compras parceladas: várias parcelas pequenas somadas comprometem a renda dos próximos meses sem você perceber.",
+        "scene": "a calculator and a small pile of coins next to a takeaway coffee cup"
+      },
+      {
+        "slide": "Técnicas que funcionam",
+        "bullets": [
+          "Regra das 48 horas",
+          "Lista antes de comprar",
+          "Revise assinaturas todo mês"
+        ],
+        "text": "Algumas técnicas ajudam muito. A regra das quarenta e oito horas: antes de uma compra por impulso, espere dois dias. Se ainda fizer sentido, compre. Faça lista antes de ir ao mercado. E revise suas assinaturas todo mês, cancelando o que não usa.",
+        "scene": "an hourglass on a desk next to a closed online shopping cart on a laptop screen"
+      },
+      {
+        "slide": "Cartão de crédito",
+        "bullets": [
+          "É meio de pagamento, não renda extra",
+          "Pague sempre a fatura total",
+          "Fuja do rotativo"
+        ],
+        "text": "E atenção ao cartão de crédito. Ele é um meio de pagamento, não uma renda extra. Pague sempre o valor total da fatura, porque os juros do rotativo estão entre os mais altos do mercado.",
+        "scene": "a hand holding a credit card over a laptop keyboard, cautious mood, shallow depth of field"
+      },
+      {
+        "slide": "Atividade da aula",
+        "bullets": [
+          "Veja o Detector de desperdícios",
+          "Escolha 2 gastos para cortar",
+          "Acompanhe por 30 dias"
+        ],
+        "text": "Como atividade, abra o relatório da plataforma e veja o detector de desperdícios. Escolha dois gastos para reduzir e acompanhe por trinta dias. Este conteúdo é educativo. Até a próxima aula!",
+        "scene": "a woman reviewing charts on a laptop with a notebook, focused, home office"
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "slug": "como-sair-das-dividas",
+    "title": "Como sair das dívidas",
+    "segments": [
+      {
+        "slide": "Saindo das dívidas",
+        "bullets": [
+          "Dívida tem solução",
+          "Com método e constância"
+        ],
+        "text": "Olá! Se você está endividado, saiba que não está sozinho, e que dívida tem solução. Nesta aula você vai conhecer um método para sair dela.",
+        "scene": "a Brazilian man sitting at a table with bills, calm determined expression, morning light"
+      },
+      {
+        "slide": "Passo 1: liste tudo",
+        "bullets": [
+          "Credor e saldo devedor",
+          "Taxa de juros ao mês",
+          "Parcela mínima"
+        ],
+        "text": "O primeiro passo é colocar tudo no papel. Liste cada dívida com o credor, o saldo devedor, a taxa de juros ao mês e a parcela mínima. Encarar os números pode assustar, mas é o que permite criar um plano.",
+        "scene": "a hand writing a list of debts on paper with a calculator beside it"
+      },
+      {
+        "slide": "Passo 2: pare de aumentar",
+        "bullets": [
+          "Evite novas dívidas",
+          "Corte gastos temporariamente",
+          "Todo valor extra vai para a dívida"
+        ],
+        "text": "O segundo passo é parar de aumentar o buraco. Evite novas compras parceladas e corte gastos temporariamente. Todo valor extra deve ir para as dívidas.",
+        "scene": "a pair of scissors next to a cut credit card on a wooden table"
+      },
+      {
+        "slide": "Avalanche × Bola de neve",
+        "bullets": [
+          "Avalanche: maior juro primeiro",
+          "Bola de neve: menor saldo primeiro",
+          "Ambas pagam o mínimo nas demais"
+        ],
+        "text": "Existem duas estratégias principais. Na avalanche, você paga primeiro a dívida com o maior juro, o que economiza mais dinheiro. Na bola de neve, você quita primeiro a menor dívida, o que traz vitórias rápidas e motivação. Nas duas, você paga o mínimo das outras.",
+        "scene": "a snowball rolling down a gentle snowy hill, metaphor for momentum, cinematic"
+      },
+      {
+        "slide": "Negocie",
+        "bullets": [
+          "Peça desconto à vista",
+          "Troque dívida cara por barata",
+          "Leia o CET antes de assinar"
+        ],
+        "text": "Também vale negociar. Muitos credores dão bons descontos para pagamento à vista. E trocar uma dívida cara, como o rotativo do cartão, por um crédito mais barato pode ajudar, sempre comparando o custo efetivo total.",
+        "scene": "two people shaking hands across a bank desk, negotiation, friendly"
+      },
+      {
+        "slide": "Atividade da aula",
+        "bullets": [
+          "Cadastre suas dívidas",
+          "Compare as duas estratégias",
+          "Siga o plano mês a mês"
+        ],
+        "text": "Como atividade, cadastre suas dívidas na aba Dívidas da plataforma e compare as duas estratégias. Veja quanto de juros você economiza e escolha o seu plano. Este conteúdo é educativo. Até a próxima!",
+        "scene": "a person checking off items on a paper plan pinned to a corkboard"
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "slug": "reserva-de-emergencia",
+    "title": "Como montar uma reserva de emergência",
+    "segments": [
+      {
+        "slide": "Reserva de emergência",
+        "bullets": [
+          "Sua proteção financeira",
+          "Tranquilidade para imprevistos"
+        ],
+        "text": "Olá! Nesta aula vamos falar da sua proteção financeira: a reserva de emergência.",
+        "scene": "an umbrella in light rain over a small house model, protection concept, cinematic"
+      },
+      {
+        "slide": "Para que serve",
+        "bullets": [
+          "Perda de renda",
+          "Problemas de saúde",
+          "Conserto urgente"
+        ],
+        "text": "A reserva serve para imprevistos de verdade: perda de emprego, um problema de saúde, um conserto urgente. Sem ela, qualquer surpresa vira dívida, muitas vezes com juros altos. Ela é a base de toda a sua vida financeira, porque é ela que impede que um imprevisto vire uma bola de neve de dívidas.",
+        "scene": "a car on a roadside with hazard lights at dusk, unexpected event"
+      },
+      {
+        "slide": "Quanto guardar",
+        "bullets": [
+          "CLT estável: 3 a 6 meses",
+          "Autônomo: 6 a 12 meses",
+          "Base: seu custo de vida mensal"
+        ],
+        "text": "O tamanho da reserva depende do seu custo de vida mensal e da estabilidade da sua renda. Quem tem emprego estável costuma mirar entre três e seis meses de despesas. Autônomos e empreendedores, entre seis e doze meses. Por exemplo: se você gasta três mil reais por mês e tem emprego estável, uma reserva de seis meses seria de dezoito mil reais. Parece muito, mas lembre-se de que ela é construída aos poucos.",
+        "scene": "a family at home in a warm living room, feeling secure"
+      },
+      {
+        "slide": "Onde deixar",
+        "bullets": [
+          "Segurança",
+          "Liquidez: resgate rápido",
+          "Rentabilidade vem por último"
+        ],
+        "text": "E onde deixar esse dinheiro? A reserva precisa de segurança e liquidez, ou seja, de resgate rápido. A rentabilidade vem em último lugar. Por isso, muitas pessoas estudam opções como o Tesouro Selic ou CDBs de liquidez diária, de instituições sólidas. Sempre pesquise antes de decidir.",
+        "scene": "a piggy bank on a desk next to a laptop showing a savings chart"
+      },
+      {
+        "slide": "Como construir",
+        "bullets": [
+          "Comece com qualquer valor",
+          "Aporte todo mês",
+          "Use só em emergências"
+        ],
+        "text": "Para construir, comece com qualquer valor e faça aportes todo mês. E combine com você mesmo: essa reserva é só para emergências. Promoção não é emergência. Uma boa ideia é direcionar para a reserva parte do décimo terceiro, da restituição do imposto de renda ou de qualquer renda extra. E, se precisar usar, não se culpe: ela existe para isso. Depois, é só recompor.",
+        "scene": "stacks of coins growing in size from left to right on a table, morning light"
+      },
+      {
+        "slide": "Atividade da aula",
+        "bullets": [
+          "Abra a aba Reserva",
+          "Calcule sua meta",
+          "Veja em quantos meses chega lá"
+        ],
+        "text": "Como atividade, abra a aba Reserva da plataforma, informe seu custo de vida e descubra sua meta e em quantos meses você chega lá. Este conteúdo é educativo e não é recomendação de investimento. Até a próxima!",
+        "scene": "a woman on her phone setting up an automatic savings transfer, smiling"
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "slug": "juros-simples-e-compostos",
+    "title": "Juros simples e compostos",
+    "segments": [
+      {
+        "slide": "Entendendo os juros",
+        "bullets": [
+          "Podem jogar contra você",
+          "Ou a seu favor"
+        ],
+        "text": "Olá! Hoje vamos entender os juros. Eles podem jogar contra você, nas dívidas, ou a seu favor, nos investimentos.",
+        "scene": "a close-up of coins and an old analog clock on a desk, time and money concept"
+      },
+      {
+        "slide": "Juros simples",
+        "bullets": [
+          "Calculados só sobre o valor inicial",
+          "R$ 1.000 a 1% a.m. = R$ 10 todo mês",
+          "12 meses: R$ 1.120"
+        ],
+        "text": "Nos juros simples, o rendimento é calculado só sobre o valor inicial. Mil reais a um por cento ao mês rendem dez reais todo mês. Em um ano, você teria mil cento e vinte reais.",
+        "scene": "a single small plant in a pot with a few coins in the soil"
+      },
+      {
+        "slide": "Juros compostos",
+        "bullets": [
+          "Juros sobre juros",
+          "12 meses: ≈ R$ 1.126,83",
+          "A diferença cresce com o tempo"
+        ],
+        "text": "Nos juros compostos, os juros de cada mês passam a render também. São os famosos juros sobre juros. Os mesmos mil reais virariam cerca de mil cento e vinte e seis reais em um ano. Parece pouco, mas com o tempo a diferença fica enorme.",
+        "scene": "a tree growing out of a pile of coins, macro photography, golden light"
+      },
+      {
+        "slide": "O tempo é o segredo",
+        "bullets": [
+          "Quanto antes começar, melhor",
+          "Constância vence valor alto",
+          "Aportes mensais aceleram"
+        ],
+        "text": "O grande segredo dos juros compostos é o tempo. Quem começa cedo, mesmo com pouco, muitas vezes chega mais longe do que quem começa tarde com muito. E aportes mensais aceleram ainda mais. Por isso, a dica é: aporte com regularidade, reinvista os rendimentos e tenha paciência. É o tempo que transforma pequenos valores em grandes resultados.",
+        "scene": "an older Brazilian couple smiling on a park bench, long-term thinking"
+      },
+      {
+        "slide": "O lado perigoso",
+        "bullets": [
+          "Rotativo e cheque especial",
+          "Juros compostos contra você",
+          "A dívida dobra rápido"
+        ],
+        "text": "Mas cuidado: no rotativo do cartão e no cheque especial, os juros compostos jogam contra você. Com taxas altas, uma dívida pode dobrar em poucos meses. Por exemplo, uma dívida a doze por cento ao mês praticamente dobra em pouco mais de seis meses. Por isso, quitar dívidas caras costuma ser o melhor investimento que existe.",
+        "scene": "a red warning light reflected on a credit card, dramatic shallow depth of field"
+      },
+      {
+        "slide": "Atividade da aula",
+        "bullets": [
+          "Abra as Calculadoras",
+          "Use juros compostos",
+          "Simule 10 e 20 anos"
+        ],
+        "text": "Como atividade, abra as calculadoras da plataforma, use a de juros compostos e simule um aporte mensal por dez e por vinte anos. Compare os resultados. Este conteúdo é educativo, e as simulações não garantem rentabilidade futura. Até a próxima!",
+        "scene": "a person using a calculator app on a smartphone at a desk, close-up"
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "slug": "como-funcionam-os-investimentos",
+    "title": "Como funcionam os investimentos",
+    "segments": [
+      {
+        "slide": "Como funcionam os investimentos",
+        "bullets": [
+          "Fazer o dinheiro trabalhar",
+          "Com consciência dos riscos"
+        ],
+        "text": "Olá! Nesta aula você vai entender como funcionam os investimentos, de forma simples e sem promessas milagrosas.",
+        "scene": "a young woman studying finance on a laptop at night with a desk lamp"
+      },
+      {
+        "slide": "O tripé do investimento",
+        "bullets": [
+          "Rentabilidade",
+          "Risco",
+          "Liquidez"
+        ],
+        "text": "Todo investimento se apoia em três pontos: rentabilidade, que é quanto ele pode render. Risco, que é a chance de não render o esperado ou até de perder. E liquidez, que é a facilidade de resgatar o dinheiro. Normalmente, nenhum investimento é ótimo nos três ao mesmo tempo.",
+        "scene": "three glass jars labeled with nothing, filled with different amounts of coins"
+      },
+      {
+        "slide": "Mais retorno, mais risco",
+        "bullets": [
+          "Desconfie de ganhos garantidos altos",
+          "Promessa milagrosa é sinal de alerta",
+          "Pesquise a instituição"
+        ],
+        "text": "Em geral, quanto maior o retorno possível, maior o risco. Por isso, desconfie de qualquer promessa de ganho alto e garantido. Isso costuma ser sinal de golpe. Pense assim: a poupança tem liquidez alta e risco baixo, mas costuma render pouco. Ações podem render mais no longo prazo, mas oscilam bastante. Cada investimento tem seu papel.",
+        "scene": "a person on a balance beam silhouette at sunset, risk and balance metaphor"
+      },
+      {
+        "slide": "Custos e impostos",
+        "bullets": [
+          "Taxa de administração",
+          "Imposto de renda",
+          "Inflação"
+        ],
+        "text": "Também é importante olhar os custos. Taxas de administração, imposto de renda e a própria inflação reduzem o seu ganho real. O que importa é quanto sobra depois de tudo isso.",
+        "scene": "a stock price chart on a monitor in a modern office, blurred background"
+      },
+      {
+        "slide": "Antes de investir",
+        "bullets": [
+          "Quite dívidas caras",
+          "Monte a reserva",
+          "Defina objetivo e prazo"
+        ],
+        "text": "E antes de investir, organize a base: quite dívidas caras, monte sua reserva de emergência e defina o objetivo e o prazo de cada investimento. Investir sem objetivo é como viajar sem destino: você pode até andar bastante, mas não sabe onde vai chegar.",
+        "scene": "a receipt and calculator with a magnifying glass, analyzing costs"
+      },
+      {
+        "slide": "Atividade da aula",
+        "bullets": [
+          "Abra o Simulador",
+          "Compare 3 tipos de investimento",
+          "Observe imposto e inflação"
+        ],
+        "text": "Como atividade, abra o simulador da plataforma e compare três tipos de investimento para o mesmo prazo. Observe o efeito do imposto e da inflação. Lembre-se: este conteúdo é educativo, não é recomendação, e rentabilidade passada não garante rentabilidade futura. Até a próxima!",
+        "scene": "a road leading to a horizon at sunrise, goal and direction concept"
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "slug": "conhecendo-a-renda-fixa",
+    "title": "Conhecendo a renda fixa",
+    "segments": [
+      {
+        "slide": "Renda fixa",
+        "bullets": [
+          "Regras definidas na aplicação",
+          "Porta de entrada para muitos"
+        ],
+        "text": "Olá! Hoje vamos conhecer a renda fixa, a porta de entrada de muitas pessoas no mundo dos investimentos.",
+        "scene": "the Brasília congress buildings at golden hour, wide cinematic shot"
+      },
+      {
+        "slide": "Como funciona",
+        "bullets": [
+          "Você empresta dinheiro",
+          "Para o governo ou instituições",
+          "Recebe juros em troca"
+        ],
+        "text": "Na renda fixa, você empresta dinheiro para o governo, para bancos ou para empresas, e recebe juros em troca. As regras de remuneração são definidas no momento da aplicação.",
+        "scene": "a person signing a document at a bank counter, professional setting"
+      },
+      {
+        "slide": "Tesouro Direto",
+        "bullets": [
+          "Títulos do governo federal",
+          "Selic, IPCA+ e Prefixado",
+          "Investimento a partir de pouco"
+        ],
+        "text": "No Tesouro Direto, você compra títulos do governo federal. Há opções atreladas à Selic, à inflação, chamadas IPCA mais, e prefixadas. É possível começar com valores baixos. O Tesouro Selic costuma ser estudado para reserva de emergência, por ter baixa oscilação. Já o IPCA mais protege o poder de compra no longo prazo.",
+        "scene": "a tablet showing a government bond investment screen on a desk"
+      },
+      {
+        "slide": "CDB, LCI e LCA",
+        "bullets": [
+          "CDB: emitido por bancos",
+          "LCI e LCA: isentas de IR para pessoa física",
+          "Cobertura do FGC até o limite"
+        ],
+        "text": "Os CDBs são emitidos por bancos. Já as LCIs e LCAs são ligadas aos setores imobiliário e do agronegócio e, para pessoa física, são isentas de imposto de renda. Esses produtos contam com a garantia do FGC, dentro dos limites do fundo. Compare sempre a rentabilidade líquida, ou seja, depois do imposto. Às vezes uma LCI que rende menos no papel acaba entregando mais no bolso.",
+        "scene": "a modern bank branch facade with glass, clean daylight"
+      },
+      {
+        "slide": "Fique atento",
+        "bullets": [
+          "Prazo e carência",
+          "Marcação a mercado",
+          "Tabela regressiva de IR"
+        ],
+        "text": "Mas renda fixa não significa risco zero. Atenção ao prazo e à carência, à marcação a mercado, que pode gerar perdas em resgates antecipados, e ao imposto de renda, que diminui conforme o tempo da aplicação. O imposto começa em vinte e dois e meio por cento para aplicações de até seis meses e cai para quinze por cento depois de dois anos.",
+        "scene": "a hand placing a coin on a stack beside a small house model and a wheat stalk"
+      },
+      {
+        "slide": "Atividade da aula",
+        "bullets": [
+          "Simule Tesouro, CDB e LCI",
+          "Mesmo valor e prazo",
+          "Compare o líquido final"
+        ],
+        "text": "Como atividade, use o simulador para comparar Tesouro, CDB e LCI com o mesmo valor e prazo, e veja qual sobra mais depois do imposto. Este conteúdo é educativo e não é recomendação de investimento. Até a próxima!",
+        "scene": "a woman comparing numbers on two sheets of paper at a desk"
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "slug": "conhecendo-a-renda-variavel",
+    "title": "Conhecendo a renda variável",
+    "segments": [
+      {
+        "slide": "Renda variável",
+        "bullets": [
+          "Retorno não definido de antemão",
+          "Mais oscilação, mais potencial"
+        ],
+        "text": "Olá! Nesta aula vamos conhecer a renda variável, onde o retorno não é definido de antemão.",
+        "scene": "a modern stock exchange trading screen with green and red numbers, blurred"
+      },
+      {
+        "slide": "Ações",
+        "bullets": [
+          "Você vira sócio de empresas",
+          "Ganhos com valorização e dividendos",
+          "Preço oscila todos os dias"
+        ],
+        "text": "Ao comprar ações, você se torna sócio de uma empresa. Você pode ganhar com a valorização e com a distribuição de lucros, os dividendos. Mas o preço oscila todos os dias, e pode cair bastante. A renda variável pode oferecer retornos maiores no longo prazo, mas exige preparo emocional para enfrentar as oscilações. Por isso, antes de comprar uma ação, estude a empresa: o que ela faz, se dá lucro, se tem dívidas e quais são as perspectivas do setor.",
+        "scene": "a business meeting in a modern Brazilian office seen from afar, ownership concept"
+      },
+      {
+        "slide": "Fundos imobiliários",
+        "bullets": [
+          "Cotas de imóveis e recebíveis",
+          "Rendimentos geralmente mensais",
+          "Cotas também oscilam"
+        ],
+        "text": "Os fundos imobiliários, ou FIIs, reúnem imóveis e títulos do setor. Eles costumam distribuir rendimentos mensais, mas o valor das cotas também varia. Eles são uma forma de ter renda ligada ao mercado imobiliário sem precisar comprar um imóvel inteiro.",
+        "scene": "a modern commercial building and shopping mall exterior at dusk"
+      },
+      {
+        "slide": "ETFs",
+        "bullets": [
+          "Fundos que seguem um índice",
+          "Diversificação com uma compra",
+          "Custos geralmente baixos"
+        ],
+        "text": "Já os ETFs são fundos que acompanham um índice, como o Ibovespa. Com uma única compra, você tem uma carteira diversificada, geralmente com custo baixo.",
+        "scene": "a pie chart made of colorful paper pieces on a desk, diversification"
+      },
+      {
+        "slide": "Regras de ouro",
+        "bullets": [
+          "Pense no longo prazo",
+          "Diversifique",
+          "Só invista o que não vai precisar logo",
+          "Não siga dicas milagrosas"
+        ],
+        "text": "Algumas regras de ouro: pense no longo prazo, diversifique, invista apenas o dinheiro que não vai precisar tão cedo e nunca siga dicas milagrosas. Quedas fazem parte do caminho. Uma boa prática é investir aos poucos, todo mês, em vez de tentar acertar o melhor momento de entrar no mercado. Ninguém consegue prever isso com segurança.",
+        "scene": "a calm person meditating near a window with city skyline, patience concept"
+      },
+      {
+        "slide": "Atividade da aula",
+        "bullets": [
+          "Pesquise o que é um índice",
+          "Simule um ETF no Simulador",
+          "Teste cenários diferentes"
+        ],
+        "text": "Como atividade, pesquise o que é o Ibovespa e simule um ETF no simulador da plataforma, testando cenários diferentes de rentabilidade. Este conteúdo é educativo, não é recomendação, e não há garantia de retorno. Até a próxima!",
+        "scene": "a young man researching on a laptop with financial news on screen"
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "slug": "construir-patrimonio-longo-prazo",
+    "title": "Construindo patrimônio a longo prazo",
+    "segments": [
+      {
+        "slide": "Patrimônio a longo prazo",
+        "bullets": [
+          "Juntando tudo o que aprendemos",
+          "Um plano para a vida toda"
+        ],
+        "text": "Olá! Chegamos à última aula. Agora vamos juntar tudo o que você aprendeu para construir patrimônio a longo prazo.",
+        "scene": "a mountain trail with a hiker reaching the top at sunrise, achievement"
+      },
+      {
+        "slide": "A ordem certa",
+        "bullets": [
+          "1. Organize o orçamento",
+          "2. Quite dívidas caras",
+          "3. Monte a reserva",
+          "4. Invista com objetivos"
+        ],
+        "text": "Existe uma ordem que funciona: primeiro, organize o orçamento. Depois, quite as dívidas caras. Em seguida, monte sua reserva de emergência. E só então invista, com objetivos claros.",
+        "scene": "a staircase leading upward in a bright modern building, step-by-step concept"
+      },
+      {
+        "slide": "Metas com prazo",
+        "bullets": [
+          "Curto prazo: até 2 anos",
+          "Médio prazo: 2 a 5 anos",
+          "Longo prazo: aposentadoria"
+        ],
+        "text": "Separe suas metas por prazo. Uma viagem ou troca de carro é de curto ou médio prazo. A aposentadoria e a independência financeira são de longo prazo. Cada meta pede um tipo de investimento diferente. Pense também na sua independência financeira: o momento em que seus investimentos conseguem cobrir parte ou todo o seu custo de vida.",
+        "scene": "a vision board with travel photos and a house picture on a wall"
+      },
+      {
+        "slide": "Os três aliados",
+        "bullets": [
+          "Tempo",
+          "Constância",
+          "Aumento gradual dos aportes"
+        ],
+        "text": "Seus três grandes aliados são o tempo, a constância e o aumento gradual dos aportes. Toda vez que sua renda crescer, aumente também o quanto você investe, antes de aumentar o padrão de vida. Pequenos aumentos fazem diferença: subir o aporte em cinquenta reais a cada ano já muda bastante o resultado depois de duas décadas.",
+        "scene": "an hourglass with golden sand and a growing plant beside it"
+      },
+      {
+        "slide": "Proteja o que construiu",
+        "bullets": [
+          "Diversificação",
+          "Seguros quando fizer sentido",
+          "Revisão anual da carteira"
+        ],
+        "text": "E proteja o que você construiu: diversifique, avalie seguros quando fizer sentido e revise seus investimentos pelo menos uma vez por ano. E cuide também do seu maior ativo: você. Investir em conhecimento e na sua carreira é uma das formas mais eficientes de aumentar sua renda e acelerar seus objetivos.",
+        "scene": "a strong brick wall foundation being built, protection and stability"
+      },
+      {
+        "slide": "Atividade final",
+        "bullets": [
+          "Crie 3 metas na aba Metas",
+          "Uma de cada prazo",
+          "Acompanhe todo mês"
+        ],
+        "text": "Como atividade final, crie três metas na aba Metas da plataforma, uma de cada prazo, e acompanhe todo mês. Parabéns por chegar até aqui! Este conteúdo é educativo e não é recomendação de investimento. Conte com a gente nessa jornada!",
+        "scene": "a happy Brazilian family celebrating at home, warm light, success"
+      }
+    ]
+  }
+]
